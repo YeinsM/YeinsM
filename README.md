@@ -1,74 +1,69 @@
 # Hi, I'm Wilder Mancera 👋
 
-### Full Stack Developer · Enterprise Software · Product Development
+### Founder of TechBrains Software · Senior Software Engineer · Full Stack
 
-I connect every part of a product: **how it looks, how people use it, and how it works underneath.** I build solutions that are clear to their users and well structured for the teams maintaining them.
+I make systems actually work: data that adds up, processes that don't run twice, and screens that don't crash when traffic grows.
 
-[Portfolio](https://wilder-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/wilder-mancera/) · [Email](mailto:yeinsmancera@gmail.com)
+🌐 [Portfolio](https://wilder-portfolio.vercel.app/) · 💼 [LinkedIn](https://www.linkedin.com/in/wilder-mancera/) · ✉️ [Email](mailto:yeinsmancera@gmail.com)
 
-**Open to freelance projects and employment opportunities.**
+🟢 **Open to freelance projects and employment opportunities.**
 
-## What I work with
+---
 
-| Area | Technologies & practices |
+## ⚡ At a glance
+
+- 🧠 Founder of **[TechBrains Software](https://www.techbrains.com.do/)**
+- 🔭 Senior Software Engineer at **Qrioso Software Consulting**
+- 🚀 Performance improvements of up to **85%**, looking at queries before hardware
+- 🔗 Integrations & ERP, including Dynamics 365 Business Central
+- 🤖 Automation & AI: bots, agents and algorithmic trading on MetaTrader 5
+
+## 🧰 What I work with
+
+| | Technologies |
 | --- | --- |
-| Backend | C# · .NET / ASP.NET Core · Node.js · Java |
-| Frontend | Angular · React · JavaScript |
-| Databases | SQL Server · PostgreSQL · MongoDB |
-| Business applications | Microsoft Dynamics 365 Business Central · AL · Custom extensions & integrations |
-| Quality & delivery | QA automation · CI/CD · GitHub · GitLab · Azure DevOps |
-| Cloud & collaboration | Azure · AWS · Agile / Scrum |
+| ⚙️ Backend | C# · .NET / ASP.NET Core · Java · Python · Node.js |
+| 🎨 Frontend | React · Angular · TypeScript · JavaScript |
+| 🗄️ Databases | SQL Server · PostgreSQL · MongoDB |
+| 🏢 Business apps | Dynamics 365 Business Central · AL · Extensions & integrations |
+| ✅ Quality & delivery | QA automation · CI/CD · GitHub · GitLab · Azure DevOps |
+| ☁️ Cloud & teamwork | AWS · Azure · Agile / Scrum |
 
-## Experience
+## 🛠️ Selected projects
 
-**Software Engineer · TECHBRAINS SOFTWARE SRL**
-February 2026 — Present
+| Project | What it is | Stack |
+| --- | --- | --- |
+| 📊 [DeltaForex](https://deltaforex.org/) | Tracking platform for a trading community: product development, test automation and delivery | React · Node.js · PostgreSQL |
+| 🧠 [TechBrains](https://www.techbrains.com.do/) | The platform of my own company and its services | React · .NET · SQL Server |
+| 🏆 [Torneo BM Cargo](https://inscripciontorneo.bmcargo.com/) | Changes and fixes on a tournament registration platform | React · Node.js · MongoDB |
 
-Building and modernizing solutions for different clients across frontend, backend, and data. My work includes performance improvements, automated integrations, and architecture and maintenance improvements.
+👉 More previews in my [portfolio](https://wilder-portfolio.vercel.app/).
 
-Previously:
+## 💼 Experience
 
-- **DEXTRA SRL · Software Consultant** — Built Business Central extensions in AL, contributed to banking integrations, and automated translation of multilingual extensions. June 2025 — February 2026.
-- **Banco BACC · Software Developer** — Developed commission management, internal request, and loan dashboard systems; strengthened authentication and software maintainability. April 2023 — June 2025.
-- **Aloe Software SRL · Software Developer** — Improved application performance through refactoring and process optimization with React, .NET Core, and SQL Server. January — June 2022.
-- **Coding Space · Coding Instructor** — Taught programming and problem-solving to students aged 6–17 using Scratch and JavaScript. October 2021 — January 2022.
+**Founder · TechBrains Software** — February 2026 – Present
+I lead my own software company, building solutions across frontend, backend and data: performance improvements, automated integrations and maintainability.
 
-## Selected projects
-
-### [DeltaForex](https://deltaforex.org/)
-A tracking platform for a trading community. Work spanning product development, test automation, and delivery processes.
-
-**React · Node.js · PostgreSQL · CI/CD · QA Automation · DevOps**
-
-### [TechBrains](https://www.techbrains.com.do/)
-A corporate platform presenting a software development startup and its services.
-
-**React · .NET · SQL Server · CI/CD · QA Automation**
-
-### [Torneo BM Cargo](https://inscripciontorneo.bmcargo.com/)
-Contributed modifications and fixes across an existing tournament registration platform.
-
-**React · Node.js · MongoDB · CI/CD · QA Automation**
-
-Visit my [portfolio](https://wilder-portfolio.vercel.app/) for project previews and more about my contributions.
-
-## Let's build something useful
-
-Have a product to develop, an existing platform to improve, or a team I could join? Let's talk about what you need.
-
-**[yeinsmancera@gmail.com](mailto:yeinsmancera@gmail.com)** · **[Connect on LinkedIn](https://www.linkedin.com/in/wilder-mancera/)**
+**Senior Software Engineer · Qrioso Software Consulting** — October 2026 – Present
+Backend in Java and Python, React and AWS.
 
 <details>
-<summary><strong>En español</strong></summary>
+<summary><strong>Previous roles</strong></summary>
 
-### Hola, soy Wilder Mancera
+- **DEXTRA · Software Consultant** (Jun 2025 – Feb 2026): Business Central extensions in AL, banking integrations and automated translation of multilingual extensions.
+- **Banco BACC · Software Developer** (Apr 2023 – Jun 2025): commission management, internal requests and loan dashboards; stronger authentication and maintainability.
+- **Aloe Software · Software Developer** (Jan – Jun 2022): performance through refactoring with React, .NET Core and SQL Server.
+- **Coding Space · Coding Instructor** (Oct 2021 – Jan 2022): programming for students aged 6–17 with Scratch and JavaScript.
 
-Soy desarrollador full stack. Me interesa conectar todas las partes de un producto: cómo se ve, cómo se utiliza y cómo funciona por dentro. Busco crear soluciones claras para quienes las usan y bien estructuradas para quienes las mantienen.
+</details>
 
-Actualmente trabajo como **Software Engineer en TECHBRAINS SOFTWARE SRL**. Mi experiencia abarca .NET y Node.js en backend, Angular y React en frontend, bases de datos SQL y NoSQL, y extensiones e integraciones con Microsoft Dynamics 365 Business Central y AL.
+## 🤝 Let's build something useful
 
-Acompaño el desarrollo con automatización de pruebas, integración y entrega continuas, y mejoras de rendimiento y mantenimiento.
+Have a slow system, a pending integration or a product to get off the ground? **[Send me an email](mailto:yeinsmancera@gmail.com)** or **[connect on LinkedIn](https://www.linkedin.com/in/wilder-mancera/)**.
 
-**Estoy abierto a proyectos freelance y oportunidades de empleo.** Puedes conocer mi trabajo en el [portafolio](https://wilder-portfolio.vercel.app/) o escribirme a [yeinsmancera@gmail.com](mailto:yeinsmancera@gmail.com).
+<details>
+<summary><strong>🇩🇴 En español</strong></summary>
+
+Soy fundador de TechBrains Software y desarrollador full stack senior. Trabajo con .NET, Java, Python, React y Angular, bases de datos SQL y NoSQL, e integraciones con Dynamics 365 Business Central. **Estoy abierto a proyectos freelance y oportunidades de empleo.**
 
 </details>
